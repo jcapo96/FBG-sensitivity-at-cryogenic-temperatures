@@ -1,0 +1,130 @@
+\section{Results and discussion}
+\label{sec:results}
+
+The thermal sensitivity of FBG sensors coated with six different configurations has been measured following the procedure described in Section~\ref{sec:method}. The samples under test include: bare (uncoated) fiber, polyimide-coated, ORMOCER-coated, ORMOCER-T-coated, a polyimide-coated fiber with an extruded PEEK skin of a few micrometers (155~$\mu$m outer diameter), and PEEK-coated over a polyimide primary with 400~$\mu$m outer diameter.
+% NOTE (2026-12-12): the 155-um sample is a polyimide-coated fiber with a thin extruded PEEK skin, not a thin
+% PEEK coating; the thick fibers are PEEK over a polyimide primary. Evidence kept outside this repository.
+In this section, the Bragg wavelength shift as a function of temperature is presented for each sample, the thermal sensitivities are extracted and compared, and the results are discussed in the context of the DUNE FD-VD requirements.
+
+\subsection{Bragg wavelength shift as a function of temperature}
+\label{sec:bragg_shift}
+
+The Bragg wavelength shift $\Delta\lambda_B$ as a function of temperature is shown in Figures~\ref{fig:bragg_shift_bare} to~\ref{fig:bragg_shift_peek400} for each of the six fiber configurations tested. In each figure, the data points correspond to the mean Bragg wavelength shift and mean temperature obtained at each pressure plateau, as described in Section~\ref{sec:bragg_acquisition}. The error bars represent the standard deviation of the measurements within each plateau. A linear fit to the data is superimposed, from which the thermal sensitivity is extracted as the slope.
+
+\begin{figure}[htbp]
+    \centering
+    %\includegraphics[width=0.65\linewidth]{images/bragg_shift_bare.pdf}
+    \caption{Bragg wavelength shift as a function of temperature for the bare (uncoated) FBG sensor. The solid line represents the result of a linear fit to the data.}
+    \label{fig:bragg_shift_bare}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    %\includegraphics[width=0.65\linewidth]{images/bragg_shift_polyimide.pdf}
+    \caption{Bragg wavelength shift as a function of temperature for the polyimide-coated FBG sensor. The solid line represents the result of a linear fit to the data.}
+    \label{fig:bragg_shift_polyimide}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    %\includegraphics[width=0.65\linewidth]{images/bragg_shift_ormocer.pdf}
+    \caption{Bragg wavelength shift as a function of temperature for the ORMOCER-coated FBG sensor. The solid line represents the result of a linear fit to the data.}
+    \label{fig:bragg_shift_ormocer}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    %\includegraphics[width=0.65\linewidth]{images/bragg_shift_ormocert.pdf}
+    \caption{Bragg wavelength shift as a function of temperature for the ORMOCER-T-coated FBG sensor. The solid line represents the result of a linear fit to the data.}
+    \label{fig:bragg_shift_ormocert}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    %\includegraphics[width=0.65\linewidth]{images/bragg_shift_pipeek155.pdf}
+    \caption{Bragg wavelength shift as a function of temperature for the polyimide-coated FBG sensor with a thin PEEK skin (155~$\mu$m outer diameter). The solid line represents the result of a linear fit to the data.}
+    \label{fig:bragg_shift_pipeek155}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    %\includegraphics[width=0.65\linewidth]{images/bragg_shift_peek400.pdf}
+    \caption{Bragg wavelength shift as a function of temperature for the FBG sensor with a PEEK coating over a polyimide primary (400~$\mu$m outer diameter). The solid line represents the result of a linear fit to the data.}
+    \label{fig:bragg_shift_peek400}
+\end{figure}
+
+% PLACEHOLDER: Alternatively, a single combined figure with all six curves overlaid could replace the individual figures above:
+%\begin{figure}[htbp]
+%    \centering
+%    \includegraphics[width=0.85\linewidth]{images/bragg_shift_all.pdf}
+%    \caption{Bragg wavelength shift as a function of temperature for all six fiber configurations: bare, polyimide, ORMOCER, ORMOCER-T, polyimide with PEEK skin (155~$\mu$m) and PEEK on polyimide (400~$\mu$m). The solid lines represent linear fits to the data.}
+%    \label{fig:bragg_shift_all}
+%\end{figure}
+
+\subsection{Temperature sensitivity}
+\label{sec:sensitivity}
+
+The thermal sensitivity $S = d\lambda_B / dT$ extracted from the linear fits for each coating material is summarized in Table~\ref{tab:sensitivities}. The sensitivity enhancement factor with respect to the bare fiber, defined as $\eta = S_{\mathrm{coated}} / S_{\mathrm{bare}}$, is also reported.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Thermal sensitivity and enhancement factor for each fiber configuration measured in the temperature range XX--XX~K. The enhancement factor $\eta$ is computed relative to the bare fiber sensitivity.}
+    \label{tab:sensitivities}
+    \begin{tabular}{l c c}
+        \hline
+        Coating material & Sensitivity (pm/K) & Enhancement factor $\eta$ \\
+        \hline
+        Bare             & XX $\pm$ XX & 1.0 \\
+        Polyimide        & XX $\pm$ XX & XX  \\
+        ORMOCER          & XX $\pm$ XX & XX  \\
+        ORMOCER-T        & XX $\pm$ XX & XX  \\
+        Polyimide + PEEK skin (155~$\mu$m) & XX $\pm$ XX & XX  \\
+        PEEK on polyimide (400~$\mu$m) & XX $\pm$ XX & XX  \\
+        \hline
+    \end{tabular}
+\end{table}
+
+The bare fiber exhibits the lowest sensitivity, as expected from the vanishing thermal expansion coefficient of silica at cryogenic temperatures. All coated fibers show a significantly enhanced sensitivity due to the thermally induced strain imposed by the coating material on the fiber core upon cooling.
+
+% PLACEHOLDER: Add specific numerical discussion once values are available.
+% - Which coating yields the highest sensitivity?
+% - Dependence on coating thickness: within the thick PEEK fibers (395-440 um) only; the 155-um
+%   sample is a polyimide fiber with a PEEK skin and cannot be the thin end of a PEEK series.
+% - How do ORMOCER and ORMOCER-T compare?
+% - Where does polyimide rank among the tested coatings?
+
+\subsection{Comparison of coating materials}
+\label{sec:comparison}
+
+% PLACEHOLDER: Include a bar chart or similar figure comparing all sensitivities side by side.
+%\begin{figure}[htbp]
+%    \centering
+%    \includegraphics[width=0.75\linewidth]{images/sensitivity_comparison.pdf}
+%    \caption{Comparison of the thermal sensitivities measured for the six fiber configurations. The error bars represent the uncertainty on the linear fit slope.}
+%    \label{fig:sensitivity_comparison}
+%\end{figure}
+
+The comparison of the six configurations allows to evaluate the role of both the coating material and its geometry in determining the thermal sensitivity of the FBG sensor.
+
+% PLACEHOLDER: Discuss the following points once the data is available:
+% - Effect of coating material: compare ORMOCER vs ORMOCER-T vs polyimide vs PEEK.
+% - Effect of coating geometry: within the thick PEEK fibers (395-440 um); compare the 155-um polyimide+PEEK-skin
+%   sample with the polyimide fiber (154 um) instead: same coating material, different fiber type.
+% - Reproducibility: discuss uniformity of the sensitivity across multiple FBGs inscribed on the same fiber, if applicable.
+% - Linearity: comment on the quality of the linear fit (R^2 or chi^2/ndf) for each sample.
+
+\subsection{Discussion}
+\label{sec:discussion}
+
+% PLACEHOLDER: Interpret the results in terms of the thermal expansion coefficients of the coating materials.
+% - Relate measured sensitivities to known CTE values of ORMOCER, ORMOCER-T, polyimide, PEEK and silica.
+% - Discuss the trade-off between sensitivity enhancement and coating thickness (thermal inertia, shadowing).
+
+The suitability of each coating material for the DUNE FD-VD temperature monitoring system is assessed based on the following criteria: (i) the thermal sensitivity must be sufficient to resolve temperature gradients of a few tens of mK; (ii) the sensor size must be small enough to minimize shadowing of drifting electrons; (iii) the coating must be compatible with high-voltage environments and long-term immersion in liquid argon.
+
+% PLACEHOLDER: Based on the measured sensitivities and the criteria above, state which coating material(s) are the most promising candidates for the DUNE FD-VD application.
+
+% PLACEHOLDER: Compare the measured values with previously reported sensitivities in the literature.
+% - Reference values for ORMOCER-coated FBGs at cryogenic T from [XX].
+% - Reference values for polyimide-coated FBGs at cryogenic T from [XX].
+% - Reference values for PEEK-coated FBGs at cryogenic T from [XX].

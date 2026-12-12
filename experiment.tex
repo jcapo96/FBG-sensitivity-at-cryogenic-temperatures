@@ -1,0 +1,30 @@
+\section{Measurement procedure}
+\label{sec:method}
+
+The experiment is designed in such a way that it is possible to control the temperature of the liquid by adjusting the pressure in the vessel. The needle valve allows to very precisely control the amount of gas being released. This allows to obtain stationary regimes where thermodynamic equilibrium is reached at different operating pressures. In Figure \ref{fig:temps_vs_press} the evolution of the pressure as a function of time, in blue, shows how it is in fact possible to create several long-enough plateaus during a single calibration run. In the same figure, in red, it becomes obvious how the temperature follows a similar trend. For a given operating pressure, the thermodynamic equilibrium is reached later. The fact that both pressure and temperature generate plateaus after a pressure value has been set can only be explained because thermodynamic equilibrium has been reached.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.45\linewidth]{images/temp_press_calib.pdf}
+    \includegraphics[width=0.45\linewidth]{images/temps_vs_press.pdf}
+    \caption{Left: Evolution of the temperature measured by one of the reference high-precision RTDs, in red. In blue, the evolution of the pressure measured by the gauge sensor installed before the gas outlet. Right: Measured dependence of the temperature as a function of the pressure in the vessel.}
+    \label{fig:temps_vs_press}
+\end{figure}
+
+In Figure \ref{fig:temps_vs_press} (right), the dependence of the temperature as a function of the pressure in the vessel is parameterized. To obtain the curve, the different plateaus are selected within the appropriate time range. Then, the average temperature and average pressure are calculated. The error bars are associated with the standard deviation of the temperature and pressure within the plateau. Then, a second-order polynomial is used to fit the data points and the parameterization of the curve is obtained. With that parameterization, it is therefore possible to predict the temperature that a given operating pressure will produce.
+
+\subsection{Bragg wavelength acquisition}
+\label{sec:bragg_acquisition}
+
+During each temperature plateau, the interrogator continuously records the reflected Bragg wavelength of the FBG sensors inscribed on the fiber under test. Simultaneously, the reference RTDs installed in the sample holder provide an independent measurement of the temperature. Since the FBG sensors and the reference RTDs are placed in close proximity on the reel, as described in Section~\ref{sec:setup}, both types of sensors are exposed to the same temperature at all times.
+
+For each plateau, the Bragg wavelength is averaged over the same time window used to determine the mean temperature from the RTDs. The associated uncertainty on the Bragg wavelength is taken as the standard deviation of the wavelength readings within the plateau. This procedure yields a set of data points consisting of pairs of mean Bragg wavelength and mean temperature, one for each pressure plateau.
+
+\subsection{Extraction of the thermal sensitivity}
+\label{sec:sensitivity_extraction}
+
+The thermal sensitivity of an FBG sensor is defined as the derivative of the Bragg wavelength with respect to temperature, $S = d\lambda_B / dT$. To determine the sensitivity of each sample, the Bragg wavelength shift, $\Delta\lambda_B = \lambda_B(T) - \lambda_B(T_{\mathrm{ref}})$, is computed with respect to a reference temperature $T_{\mathrm{ref}}$ and plotted as a function of temperature. A linear fit to the data in the temperature range of interest provides the thermal sensitivity as the slope of the fitted line.
+
+For bare silica fibers at cryogenic temperatures, the sensitivity is expected to be very low, of the order of a few pm/K, due to the vanishing thermal expansion coefficient of silica at low temperatures. However, for coated fibers, the coating material imposes an additional strain on the fiber as it contracts upon cooling, effectively amplifying the wavelength shift. The measured sensitivity therefore reflects the combined effect of the thermo-optic coefficient of the silica core and the thermally induced strain from the coating.
+
+The measurement procedure described above is repeated identically for each of the fiber samples under test: bare, acrylic-coated, polyimide-coated, ORMOCER-coated, PEEK-coated over a polyimide primary, and the polyimide fiber with a thin PEEK skin. This allows a direct comparison of the thermal sensitivities of the different coating materials under the same experimental conditions.
